@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+.figma/
+.claude/
+AGENTS.md
+CLAUDE.md
+.env*
+next-env.d.ts
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.figma/runtime/
+.tmp-*
+/playwright-report/
+/test-results/
+/.figma/design-context/
+
+# État agentplat géré par la plateforme, et non code source du projet. Dans
+# l’organisation mono-dépôt initiée par le client (spécification Make `Path: "."`),
+# la racine du dépôt EST la racine de l’espace de travail; ces fichiers se trouvent
+# donc dans ce dépôt plutôt qu’à côté.
+/.plugins/
+/.opencode-skills/
